@@ -42,3 +42,17 @@ def test_generated_visual_assets_are_all_present():
     assert len(REQUIRED_VISUAL_ASSETS["her"]) == 4
     assert len(REQUIRED_VISUAL_ASSETS["friend"]) == 4
     assert pending == []
+
+
+
+def test_each_journey_has_two_safe_track_links_on_its_opening_card():
+    assert [track.title for track in PAGES[0].music_tracks] == ["Iktara", "Love You Zindagi"]
+    assert [track.title for track in FRIEND_PAGES[0].music_tracks] == [
+        "Sparkle - Original Version",
+        "One Summer's Day",
+    ]
+    for page in (*PAGES, *FRIEND_PAGES):
+        for track in page.music_tracks:
+            assert track.url.startswith("https://open.spotify.com/track/")
+            assert track.button_label.startswith("Listen · ")
+    assert not any(page.music_tracks for page in (*PAGES[1:], *FRIEND_PAGES[1:]))
