@@ -36,25 +36,44 @@ V17_LEGACY_MESSAGES = {
     ),
 }
 
+# Exact old defaults are migrated forward; hand-written edits remain untouched.
+V17_DEFAULT_MESSAGES = {
+    "her": (
+        "Saida, I don't always find the right words at the right time, but I do notice "
+        "the thoughtful things you say and the way you put feelings into words. I'm "
+        "glad our paths crossed. I hope the year ahead brings you good people, peaceful "
+        "days and plenty of reasons to smile.\n\n"
+        "নিজের যত্ন নিও। তোমার জন্য মন থেকে ভালো চাই।"
+    ),
+    "friend": (
+        "Piash, you're one of the people who makes ordinary days more fun. I appreciate "
+        "having you as my best friend. Here's to more random chats, anime recommendations, "
+        "art ideas and good memories. Happy birthday, bro."
+    ),
+}
+
 DEFAULTS: dict[str, dict[str, str]] = {
     "her": {
         "nickname": "Saida Jannat",
         "alias": "Saida",
         "custom_message": (
-            "Saida, I don't always find the right words at the right time, but I do notice "
-            "the thoughtful things you say and the way you put feelings into words. I'm "
-            "glad our paths crossed. I hope the year ahead brings you good people, peaceful "
-            "days and plenty of reasons to smile.\n\n"
-            "নিজের যত্ন নিও। তোমার জন্য মন থেকে ভালো চাই।"
+            "Saida, I wanted to leave one last note here instead of another generic birthday line. "
+            "I'm glad our paths crossed, and I genuinely enjoy the thoughtful way you express yourself. "
+            "I hope the year ahead gives you room to grow into the things you're working towards, "
+            "time for the people and pages you love, and ordinary days that turn out better than expected.\n\n"
+            "জীবনের নতুন বছরটা সুন্দর হোক। নিজের স্বপ্নের দিকে এগিয়ে যেও, আর নিজের যত্ন নিও। "
+            "তোমার জন্য মন থেকে অনেক শুভকামনা."
         ),
     },
     "friend": {
         "nickname": "Piash Talukdar",
         "alias": "Cloudline",
         "custom_message": (
-            "Piash, you're one of the people who makes ordinary days more fun. I appreciate "
-            "having you as my best friend. Here's to more random chats, anime recommendations, "
-            "art ideas and good memories. Happy birthday, bro."
+            "Bro, another year unlocked—and somehow there's still a mod queue to escape from. "
+            "Seriously though, I'm grateful to have you as my best friend. Here's to new sketches, "
+            "anime recommendations worth sharing, ideas that make it out of the notebook, and "
+            "random conversations that turn into great memories. Whatever this year brings, I hope "
+            "it gives you plenty to look forward to. Happy birthday, Cloudline."
         ),
     },
 }
@@ -76,6 +95,7 @@ def load_personal(profile_key: str, path: Path = PERSONAL_PATH) -> dict[str, str
             if key == "custom_message" and value.strip() in {
                 LEGACY_DEFAULT_MESSAGES.get(profile_key),
                 V17_LEGACY_MESSAGES.get(profile_key),
+                V17_DEFAULT_MESSAGES.get(profile_key),
             }:
                 continue
             cleaned[key] = value.strip()[:limit]
