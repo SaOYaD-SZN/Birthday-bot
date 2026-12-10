@@ -1,4 +1,14 @@
-# V17 changelog
+# V17–V18 changelog
+
+## V18
+
+- Added two optional Spotify track buttons to each opening card, with a gentle/bright pair for Saida and an anime-film / piano pair for Cloudline.
+- Rewrote all eight story pages with more natural, specific writing and short original poetic lines.
+- Expanded both final personal notes while keeping Saida's tone respectful and unpressured and Piash's note friendship-first.
+- Added tests for safe track URLs, opening-page placement and migration from previous built-in personal notes.
+- Bumped the application revision and persistent component IDs to V18 so old preview approvals cannot arm a revised journey.
+
+## V17
 
 - Rewrote both personal notes in a more natural, concise voice.
 - Saida's birthday video remains on the first card; exact original MP4 URL preserved.
