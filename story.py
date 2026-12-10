@@ -162,9 +162,9 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="From your best friend",
         chapter="[[emoji:heart]] NO FORMAL SPEECH",
         description=(
-            "Bro, I'm genuinely glad you're my best friend. Keep making art even when the first draft looks rough, "
+            "Piash, I'm genuinely glad you're my best friend. Keep making art even when the first draft looks rough, "
             "keep finding anime that make you pause at the credits, and keep turning random ideas into things. "
-            "You don't need to have everything figured out this year.\n\n"
+            "You don't need to have everything figured out this year, Cloudline.\n\n"
             "More blank pages to fill.\n"
             "More skies worth staring at.\n"
             "More stories worth staying for.\n"
