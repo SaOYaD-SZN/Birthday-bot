@@ -1,4 +1,14 @@
-# V17–V18 changelog
+# V17–V19 changelog
+
+## V19
+
+- Replaced the earlier soundtrack picks with a more purposeful pair for each person: hopeful Hindi-film songs for Saida, and a friendship anthem plus a Naruto opening for Piash.
+- Added verified official streaming / music-video links and changed the interface wording so it supports both Spotify and YouTube.
+- Rewrote the story pages and final notes with more specific, original language, including a new short poem and a natural Bangla birthday wish for Saida.
+- Added migration handling so unchanged V18 default notes update while personal edits remain preserved.
+- Bumped the application revision and persistent button IDs to V19; fresh previews are required before arming.
+
+## V18
 
 ## V18
 
