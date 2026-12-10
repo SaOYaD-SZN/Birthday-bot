@@ -1,0 +1,121 @@
+{
+  "version": 17,
+  "size_px": 128,
+  "max_bytes": 262144,
+  "items": [
+    {
+      "key": "bow",
+      "name": "bjv17_satin_bow",
+      "path": "emoji_pack/static/bjv17_satin_bow.png",
+      "animated": false
+    },
+    {
+      "key": "heart",
+      "name": "bjv17_pearl_heart",
+      "path": "emoji_pack/static/bjv17_pearl_heart.png",
+      "animated": false
+    },
+    {
+      "key": "envelope",
+      "name": "bjv17_sealed_letter",
+      "path": "emoji_pack/static/bjv17_sealed_letter.png",
+      "animated": false
+    },
+    {
+      "key": "cake",
+      "name": "bjv17_birthday_cake",
+      "path": "emoji_pack/static/bjv17_birthday_cake.png",
+      "animated": false
+    },
+    {
+      "key": "gift",
+      "name": "bjv17_gift_box",
+      "path": "emoji_pack/static/bjv17_gift_box.png",
+      "animated": false
+    },
+    {
+      "key": "flower",
+      "name": "bjv17_pressed_flower",
+      "path": "emoji_pack/static/bjv17_pressed_flower.png",
+      "animated": false
+    },
+    {
+      "key": "cloud",
+      "name": "bjv17_cloudline",
+      "path": "emoji_pack/static/bjv17_cloudline.png",
+      "animated": false
+    },
+    {
+      "key": "ticket",
+      "name": "bjv17_little_ticket",
+      "path": "emoji_pack/static/bjv17_little_ticket.png",
+      "animated": false
+    },
+    {
+      "key": "back",
+      "name": "bjv17_arrow_back",
+      "path": "emoji_pack/static/bjv17_arrow_back.png",
+      "animated": false
+    },
+    {
+      "key": "next",
+      "name": "bjv17_arrow_next",
+      "path": "emoji_pack/static/bjv17_arrow_next.png",
+      "animated": false
+    },
+    {
+      "key": "check",
+      "name": "bjv17_tiny_check",
+      "path": "emoji_pack/static/bjv17_tiny_check.png",
+      "animated": false
+    },
+    {
+      "key": "bunny_heart",
+      "name": "bjv17_bunny_heart",
+      "path": "emoji_pack/static/bjv17_bunny_heart.png",
+      "animated": false
+    },
+    {
+      "key": "star",
+      "name": "bjv17_star_dust",
+      "path": "emoji_pack/static/bjv17_star_dust.png",
+      "animated": false
+    },
+    {
+      "key": "sparkle",
+      "name": "bjv17_soft_flare",
+      "path": "emoji_pack/static/bjv17_soft_flare.png",
+      "animated": false
+    },
+    {
+      "key": "butterfly",
+      "name": "bjv17_white_butterflies",
+      "path": "emoji_pack/animated/bjv17_white_butterflies.gif",
+      "animated": true
+    },
+    {
+      "key": "swirl",
+      "name": "bjv17_ribbon_swirl",
+      "path": "emoji_pack/animated/bjv17_ribbon_swirl.gif",
+      "animated": true
+    },
+    {
+      "key": "twinkle",
+      "name": "bjv17_twinkle",
+      "path": "emoji_pack/animated/bjv17_twinkle.gif",
+      "animated": true
+    },
+    {
+      "key": "loop",
+      "name": "bjv17_loop_dots",
+      "path": "emoji_pack/animated/bjv17_loop_dots.gif",
+      "animated": true
+    },
+    {
+      "key": "candle",
+      "name": "bjv17_candle_glow",
+      "path": "emoji_pack/animated/bjv17_candle_glow.gif",
+      "animated": true
+    }
+  ]
+}

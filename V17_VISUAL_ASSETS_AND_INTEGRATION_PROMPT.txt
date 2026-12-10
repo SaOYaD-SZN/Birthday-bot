@@ -1,0 +1,30 @@
+BIRTHDAY JOURNEY V17 — VISUAL ASSET & INTEGRATION BRIEF
+
+Use the supplied V17 project ZIP and the generated assets already inside it as the source of truth. Do not overwrite good artwork with generic stock images or AI wallpaper.
+
+ART DIRECTION
+- Saida Jannat: literary botanical scrapbook, pressed flowers, delicate butterflies, lavender/rose/ivory palette, moonlit stationery, tasteful handwritten-note atmosphere. Respect her halal preferences; keep all wording modest and non-explicit. Her writing samples are mood references only; do not copy their lines.
+- Piash Talukdar / Cloudline: anime-inspired artbook, blue-hour skies, rooftops, clouds, sketchbooks, headphones, paper planes, playful friendship energy. Do not expose or hint at his private relationship.
+- Shared system: premium Discord sticker-pack finish; coherent outlines, rich but restrained gradients, readable silhouettes, crisp details, transparent assets where required. The supplied emoji references are quality/style references only; never copy their artwork.
+
+QUALITY RULES
+- No Unicode placeholders presented as custom emoji artwork.
+- No low-effort clipart, generic wallpaper, fake text, distorted lettering, overcrowded layouts, repeated assets, or unrelated stock GIFs.
+- Render all typography in the bot, not inside generated images.
+- Inspect every emoji at 48px and 128px. Preserve transparency and optimise all emoji files below Discord's upload limit.
+- Animated emoji must be smooth, subtle, seamless loops; no strobing or excessive flashing.
+- Keep the two recipients' visual identities distinct while belonging to one Birthday Journey brand.
+
+CURRENT V17 ASSETS
+- 14 original static PNG emojis and 5 original animated GIF emojis in emoji_pack/.
+- Two recipient-specific opening scenes, chapter cards and cake moments in assets/.
+- App cover and animated banner in branding/.
+- emoji_pack/manifest.json and ASSET_MANIFEST_V17.json define the paths.
+
+INTEGRATION TASKS
+1. Inspect the entire project before editing. Preserve configuration, dates, recipient IDs, scheduling, database, DM flow and the supplied Saida video URL.
+2. Wire the generated artwork into the existing story pages using the manifest paths. Do not change the navigation into a tedious type-a-word flow; use one-tap buttons and keep a clear Back option.
+3. Keep the final feelings response private and send it only to the configured owner after clear consent from the recipient.
+4. Run python -m compileall, pytest, tools/asset_report.py, and upload_app_emojis.py --dry-run.
+5. Do not claim live Discord delivery was tested unless the bot was actually run against Discord. Never upload emojis without explicit user action.
+6. Return a clean ZIP with no extra enclosing folder, a concise changelog, and an honest test report.

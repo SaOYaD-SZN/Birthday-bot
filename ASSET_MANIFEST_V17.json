@@ -1,0 +1,73 @@
+{
+  "version": 17,
+  "status": "generated_assets_review_required",
+  "branding": [
+    {
+      "path": "branding/birthday_journey_app_cover.png",
+      "format": "PNG",
+      "size": "1200x300"
+    },
+    {
+      "path": "branding/birthday_journey_banner.gif",
+      "format": "GIF",
+      "size": "1200x300",
+      "frames": 10,
+      "loop": true
+    }
+  ],
+  "story_art": [
+    {
+      "path": "assets/saida_opening_card.gif",
+      "format": "GIF",
+      "size": "1200x675",
+      "frames": 10,
+      "loop": true
+    },
+    {
+      "path": "assets/saida_daylight_card.png",
+      "format": "PNG",
+      "size": "1200x675"
+    },
+    {
+      "path": "assets/saida_community_card.png",
+      "format": "PNG",
+      "size": "1200x675"
+    },
+    {
+      "path": "assets/saida_cake_moment.gif",
+      "format": "GIF",
+      "size": "1200x675",
+      "frames": 10,
+      "loop": true
+    },
+    {
+      "path": "assets/cloudline_opening_card.gif",
+      "format": "GIF",
+      "size": "1200x675",
+      "frames": 10,
+      "loop": true
+    },
+    {
+      "path": "assets/cloudline_offduty_card.png",
+      "format": "PNG",
+      "size": "1200x675"
+    },
+    {
+      "path": "assets/cloudline_friend_card.png",
+      "format": "PNG",
+      "size": "1200x675"
+    },
+    {
+      "path": "assets/cloudline_cake_moment.gif",
+      "format": "GIF",
+      "size": "1200x675",
+      "frames": 10,
+      "loop": true
+    }
+  ],
+  "emoji_manifest": "emoji_pack/manifest.json",
+  "emoji_count": 19,
+  "emoji_dimensions": "128x128",
+  "emoji_max_bytes": 262143,
+  "notes": "Original V17 illustration assets generated from custom visual sheets. GIFs are subtle loops. Review artwork before production use."
+}

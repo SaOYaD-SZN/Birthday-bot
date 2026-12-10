@@ -1,0 +1,1 @@
+No emoji images are bundled yet. The previous starter pack was retired. Generate the 19 exact transparent files listed in `manifest.json` using `VISUAL_ASSET_PROMPT_V17.md`, then run `python upload_app_emojis.py --dry-run`.
