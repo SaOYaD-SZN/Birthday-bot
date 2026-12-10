@@ -1,4 +1,4 @@
-# Birthday Journey · V19
+# Birthday Journey · V20
 
 A two-person Discord birthday DM experience with separate journeys for **Saida Jannat** and **Piash Talukdar (Cloudline)**.
 
@@ -17,12 +17,12 @@ Both schedules start disarmed. The bot must be online at the scheduled time. Dat
 
 Each journey has four short pages and a final personal card. Back/Next edits the same DM instead of creating a pile of messages. Each journey includes a one-tap candle moment, and the final reply form is optional and clearly says that replies go privately to the organiser.
 
-- **Saida:** a letter-style opening with her original video and two hopeful soundtrack links, an original short poem with Bangla, a STEAMer ACADEMY appreciation note, and a candle moment.
+- **Saida:** a letter-style opening with her original video and two heartfelt soundtrack links, an original short poem with Bangla, a STEAMer ACADEMY appreciation note, and a candle moment.
 - **Piash / Cloudline:** a playful off-duty opening with a friendship anthem and an anime opening, a Chief Moderator notice, a best-friend note, and a candle moment.
 
 ### Soundtrack
 
-Saida's opening card links **Aaj Kal Zindagi** (Sony Music India on YouTube) and **Khaabon Ke Parinday** (Spotify). Piash's links are **Tum Hi Ho Bandhu** and **Blue Bird** (Spotify). The bot opens official platform pages; it does not stream, download, or redistribute music. All birthday writing is original and contains no copied song lyrics.
+Saida's opening card links **Hasi (Female Version)** by Shreya Ghoshal (Sony Music India VEVO on YouTube) and **Khaabon Ke Parinday** (Spotify). Piash's links are **Tera Yaar Hoon Main** by Arijit Singh (T-Series on YouTube) and **Blue Bird** by Ikimonogakari (Spotify). The bot opens official platform pages; it does not stream, download, or redistribute music. Both journeys include original birthday verses; no copyrighted song lyrics are reproduced.
 
 There are no random unlock words, mandatory quizzes, countdown DMs, or automatic follow-up messages. The wording avoids invented shared memories and fake personality statistics.
 
