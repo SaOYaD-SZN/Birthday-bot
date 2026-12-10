@@ -71,16 +71,36 @@ V18_DEFAULT_MESSAGES = {
     ),
 }
 
+# Unchanged V19 built-in notes are upgraded to the V20 defaults; personal edits stay intact.
+V19_DEFAULT_MESSAGES = {
+    "her": (
+        "Saida, I wanted to leave you with something a little more lasting than a quick birthday line. "
+        "I'm glad we got to know each other, and I appreciate the thought you put into your words and the way "
+        "you notice small things. I hope this year gives you room to explore what you love, confidence to follow "
+        "what matters to you, and good people beside you along the way. May you collect moments you'll be happy "
+        "to remember.\n\n"
+        "নতুন বছরটা তোমার জন্য সুন্দর হোক। নিজের স্বপ্নের দিকে এগিয়ে যেও, আর নিজের যত্ন নিও। "
+        "তোমার জন্য মন থেকে অনেক শুভকামনা।"
+    ),
+    "friend": (
+        "Piash, another year unlocked. I'm genuinely glad to have you as my best friend. I hope this year "
+        "fills your sketchbook with ideas you love, puts a few unforgettable anime on your watchlist, and gives "
+        "you plenty of reasons to laugh. Here's to more conversations that wander, plans that work out, and "
+        "new projects worth being proud of. And remember: your birthday is a full-day exemption from the mod "
+        "queue. Happy birthday, Cloudline."
+    ),
+}
+
 DEFAULTS: dict[str, dict[str, str]] = {
     "her": {
         "nickname": "Saida Jannat",
         "alias": "Saida",
         "custom_message": (
             "Saida, I wanted to leave you with something a little more lasting than a quick birthday line. "
-            "I'm glad we got to know each other, and I appreciate the thought you put into your words and the way "
-            "you notice small things. I hope this year gives you room to explore what you love, confidence to follow "
-            "what matters to you, and good people beside you along the way. May you collect moments you'll be happy "
-            "to remember.\n\n"
+            "You mean a lot to me, and I'm glad our paths crossed. I appreciate the thought you put into your words "
+            "and the way you notice small things. I hope this year gives you room to explore what you love, "
+            "confidence to follow what matters to you, and good people who make you feel valued along the way. "
+            "May you collect moments you'll be happy to remember.\n\n"
             "নতুন বছরটা তোমার জন্য সুন্দর হোক। নিজের স্বপ্নের দিকে এগিয়ে যেও, আর নিজের যত্ন নিও। "
             "তোমার জন্য মন থেকে অনেক শুভকামনা।"
         ),
@@ -117,6 +137,7 @@ def load_personal(profile_key: str, path: Path = PERSONAL_PATH) -> dict[str, str
                 V17_LEGACY_MESSAGES.get(profile_key),
                 V17_DEFAULT_MESSAGES.get(profile_key),
                 V18_DEFAULT_MESSAGES.get(profile_key),
+                V19_DEFAULT_MESSAGES.get(profile_key),
             }:
                 continue
             cleaned[key] = value.strip()[:limit]
