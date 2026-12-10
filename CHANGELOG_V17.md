@@ -1,4 +1,12 @@
-# V17–V19 changelog
+# V17–V20 changelog
+
+## V20
+
+- Set Saida's soundtrack to **Hasi (Female Version)** and **Khaabon Ke Parinday**, with an official Sony Music India VEVO link.
+- Set Piash / Cloudline's soundtrack to **Tera Yaar Hoon Main** and **Blue Bird**, with the official T-Series video.
+- Added fresh, original birthday verses for both journeys and a more openly affectionate but unpressured final note for Saida.
+- Added V19-default migration coverage while preserving genuine custom_message edits.
+- Bumped the bot revision and persistent component IDs to V20 so V19 preview approvals cannot arm the updated journeys.
 
 ## V19
 
