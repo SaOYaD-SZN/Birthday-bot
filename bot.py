@@ -486,7 +486,6 @@ class BirthdayBot(commands.Bot):
                         profile.key,
                         page_index,
                         candle_scene=page.candle_scene,
-                        music_tracks=page.music_tracks,
                     )
                 )
         schedule_check.start()
