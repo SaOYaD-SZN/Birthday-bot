@@ -1,8 +1,8 @@
-# Birthday Journey · V18
+# Birthday Journey · V19
 
 A two-person Discord birthday DM experience with separate journeys for **Saida Jannat** and **Piash Talukdar (Cloudline)**.
 
-V17 includes the working bot, both four-page journeys, original story artwork, animated cards, application emoji artwork, and organiser-only preview/scheduling controls. The visual assets are bundled in this repository; they are not waiting to be generated.
+V19 includes the working bot, both four-page journeys, original story artwork, animated cards, application emoji artwork, and organiser-only preview/scheduling controls. The visual assets are bundled in this repository; they are not waiting to be generated.
 
 ## Birthday schedules
 
@@ -17,12 +17,12 @@ Both schedules start disarmed. The bot must be online at the scheduled time. Dat
 
 Each journey has four short pages and a final personal card. Back/Next edits the same DM instead of creating a pile of messages. Each journey includes a one-tap candle moment, and the final reply form is optional and clearly says that replies go privately to the organiser.
 
-- **Saida:** a letter-style opening with her original video and two soundtrack links, an original four-line wish with Bangla, a STEAMer ACADEMY appreciation note, and a candle moment.
-- **Piash / Cloudline:** a playful off-duty opening with two anime-film / piano soundtrack links, a Chief Moderator notice, a friendship note, and a candle moment.
+- **Saida:** a letter-style opening with her original video and two hopeful soundtrack links, an original short poem with Bangla, a STEAMer ACADEMY appreciation note, and a candle moment.
+- **Piash / Cloudline:** a playful off-duty opening with a friendship anthem and an anime opening, a Chief Moderator notice, a best-friend note, and a candle moment.
 
 ### Soundtrack
 
-Each opening card has two optional Spotify buttons. Saida's pair is **Iktara** and **Love You Zindagi**; Piash's pair is **Sparkle - Original Version** and **One Summer's Day**. The buttons open the track pages in Spotify; the bot does not stream, download, or redistribute music. All new writing is original and does not copy song lyrics.
+Saida's opening card links **Aaj Kal Zindagi** (Sony Music India on YouTube) and **Khaabon Ke Parinday** (Spotify). Piash's links are **Tum Hi Ho Bandhu** and **Blue Bird** (Spotify). The bot opens official platform pages; it does not stream, download, or redistribute music. All birthday writing is original and contains no copied song lyrics.
 
 There are no random unlock words, mandatory quizzes, countdown DMs, or automatic follow-up messages. The wording avoids invented shared memories and fake personality statistics.
 
