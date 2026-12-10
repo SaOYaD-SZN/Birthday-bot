@@ -23,6 +23,8 @@ def test_story_is_short_and_conversational_not_poem_song_chapters():
     assert "Saida" in all_text and "Piash" in all_text and "Cloudline" in all_text
     assert "STEAMer ACADEMY" in all_text
     assert "Chief Moderator" in all_text
+    assert "Some people bring a little light" in PAGES[1].description
+    assert "More little adventures" in FRIEND_PAGES[1].description
     assert "random word" not in all_text.casefold()
     assert "type `blow`" not in all_text.casefold()
     assert "verse" not in all_text.casefold() and "chorus" not in all_text.casefold()
@@ -47,13 +49,15 @@ def test_generated_visual_assets_are_all_present():
 
 def test_each_journey_has_two_curated_track_links_on_its_opening_card():
     assert [track.title for track in PAGES[0].music_tracks] == [
-        "Aaj Kal Zindagi",
+        "Hasi (Female Version)",
         "Khaabon Ke Parinday",
     ]
     assert [track.title for track in FRIEND_PAGES[0].music_tracks] == [
-        "Tum Hi Ho Bandhu",
+        "Tera Yaar Hoon Main",
         "Blue Bird",
     ]
+    assert PAGES[0].music_tracks[0].url == "https://www.youtube.com/watch?v=Zvp-VBmoPmI"
+    assert FRIEND_PAGES[0].music_tracks[0].url == "https://www.youtube.com/watch?v=pUh-rdWlIcY"
     allowed_hosts = ("https://open.spotify.com/track/", "https://www.youtube.com/watch?v=")
     for page in (*PAGES, *FRIEND_PAGES):
         for track in page.music_tracks:
