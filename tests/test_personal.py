@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from personal import DEFAULTS, LEGACY_DEFAULT_MESSAGES, V17_DEFAULT_MESSAGES, V18_DEFAULT_MESSAGES, load_personal
+from personal import DEFAULTS, LEGACY_DEFAULT_MESSAGES, V17_DEFAULT_MESSAGES, V18_DEFAULT_MESSAGES, V19_DEFAULT_MESSAGES, load_personal
 
 
 def test_missing_or_broken_file_is_safe(tmp_path):
@@ -60,9 +60,23 @@ def test_exact_v17_default_note_migrates_to_v18_default(tmp_path):
 
 
 
-def test_exact_v18_default_note_migrates_to_v19_default(tmp_path):
+def test_exact_v18_default_note_migrates_to_v20_default(tmp_path):
     payload = {"her": {"custom_message": V18_DEFAULT_MESSAGES["her"]}}
     f = tmp_path / "v18.json"
+    f.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    import personal
+    original = personal.PERSONAL_PATH
+    try:
+        personal.PERSONAL_PATH = f
+        assert load_personal("her", f)["custom_message"] == DEFAULTS["her"]["custom_message"]
+    finally:
+        personal.PERSONAL_PATH = original
+
+
+
+def test_exact_v19_default_note_migrates_to_v20_default(tmp_path):
+    payload = {"her": {"custom_message": V19_DEFAULT_MESSAGES["her"]}}
+    f = tmp_path / "v19.json"
     f.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     import personal
     original = personal.PERSONAL_PATH
