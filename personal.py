@@ -69,7 +69,7 @@ DEFAULTS: dict[str, dict[str, str]] = {
         "nickname": "Piash Talukdar",
         "alias": "Cloudline",
         "custom_message": (
-            "Bro, another year unlocked—and somehow there's still a mod queue to escape from. "
+            "Piash, another year unlocked—and somehow there's still a mod queue to escape from. "
             "Seriously though, I'm grateful to have you as my best friend. Here's to new sketches, "
             "anime recommendations worth sharing, ideas that make it out of the notebook, and "
             "random conversations that turn into great memories. Whatever this year brings, I hope "
