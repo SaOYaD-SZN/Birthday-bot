@@ -54,26 +54,26 @@ PAGES: tuple[Page, ...] = (
         title="[[emoji:flower]] Happy birthday, Saida.",
         chapter="[[emoji:envelope]] A LITTLE NOTE FOR YOU",
         description=(
-            "Happy birthday, Saida. I wanted this to feel a little more like a small letter than a quick notification. "
-            "Nothing you need to rush through—just a few pages, a little soundtrack, and the video I wanted you to have. "
-            "I hope today brings you warmth, good company, and at least one moment that feels completely yours.\n\n"
-            "The video button opens your original birthday video whenever you're ready."
+            "Happy birthday, Saida. Think of this as a little letter tucked between the pages of a book—"
+            "something you can open slowly, not another notification to rush past. I put together a few words, "
+            "two songs, and the video I wanted you to have. I hope today feels bright, peaceful, and completely yours.\n\n"
+            "Your original birthday video is waiting in the button below."
         ),
         color=0xE9C6D9,
         asset="saida_opening_card.gif",
         video=True,
         music_tracks=(
             MusicTrack(
-                title="Iktara",
-                artist="Amit Trivedi, Kavita Seth & Amitabh Bhattacharya",
-                url="https://open.spotify.com/track/0RJ7HhnQxJEOpGC5Htmez4",
-                button_label="Listen · Iktara",
+                title="Aaj Kal Zindagi",
+                artist="Shankar Mahadevan · Shankar-Ehsaan-Loy",
+                url="https://www.youtube.com/watch?v=4Hv7MAZLbYA",
+                button_label="Watch · Aaj Kal Zindagi",
             ),
             MusicTrack(
-                title="Love You Zindagi",
-                artist="Amit Trivedi & Jasleen Royal",
-                url="https://open.spotify.com/track/6k3XXCE1ZzwevQlxf8dNaw",
-                button_label="Listen · Love You Zindagi",
+                title="Khaabon Ke Parinday",
+                artist="Alyssa Mendonsa & Mohit Chauhan",
+                url="https://open.spotify.com/track/14eotumM24MhIgzidgN3Jx",
+                button_label="Listen · Khaabon Ke Parinday",
             ),
         ),
     ),
@@ -81,14 +81,13 @@ PAGES: tuple[Page, ...] = (
         title="Hope today has a few good surprises",
         chapter="[[emoji:star]] JUST A FEW THINGS",
         description=(
-            "I hope the year ahead is kind in the quiet ways, too: a page that holds your attention, a song that finds "
-            "the right mood, and a plan that finally works out. May you keep finding little reasons to be glad you "
-            "showed up for your own life.\n\n"
-            "May your mornings leave room to grow,\n"
-            "May good things find you as you go;\n"
-            "And when the days feel full or fast,\n"
-            "May gentle moments be the ones that last.\n\n"
-            "আজকের দিনটা নিজের মতো করে উপভোগ করো। নিজের যত্ন নিও।"
+            "I hope the year ahead brings you new things to look forward to: a book you cannot put down, "
+            "a song that becomes a favourite, a plan that finally works out, and people who make ordinary days lighter.\n\n"
+            "May there be pages you lose time in,\n"
+            "And melodies that stay;\n"
+            "New paths waiting past the rain,\n"
+            "And small joys along the way.\n\n"
+            "নতুন বছরটা তোমার জন্য সুন্দর হোক। নিজের স্বপ্নগুলোকে সময় দিও, আর নিজের যত্ন নিতে ভুলো না।"
         ),
         color=0xE9DCEB,
         asset="saida_daylight_card.png",
@@ -97,9 +96,9 @@ PAGES: tuple[Page, ...] = (
         title="A little note from the community",
         chapter="[[emoji:flower]] FROM STEAMER ACADEMY",
         description=(
-            "From the STEAMer ACADEMY corner, thank you for the patience, time and care you put into our community. "
-            "A lot of the work that makes a place welcoming happens quietly, and it deserves to be noticed. "
-            "The small things you do matter.\n\n"
+            "A community does not become welcoming by accident. It happens because people give their time, "
+            "show patience, and care about the little things. Thank you for the part you play in making "
+            "STEAMer ACADEMY a place people enjoy being part of. That quiet effort matters.\n\n"
             "আজকে mod queue একটু অপেক্ষা করুক—আজকের দিনটা তোমার।"
         ),
         color=0xDCE9E7,
@@ -109,9 +108,9 @@ PAGES: tuple[Page, ...] = (
         title="Okay, cake time.",
         chapter="[[emoji:candle]] MAKE A WISH",
         description=(
-            "Take a breath, make a wish, and keep it to yourself. No grand speech needed. Just a small pause "
-            "for something you hope the coming year brings. I hope the next chapter gives you room to grow, "
-            "people who cheer you on, and plenty of ordinary days that turn out beautifully."
+            "Before the candles go out, take one quiet moment for a wish that belongs only to you. "
+            "I hope the year gives you the time, courage, and good surprises to move towards it, "
+            "one small step at a time."
         ),
         color=0xF2DCE2,
         asset="saida_cake_moment.gif",
@@ -126,23 +125,23 @@ FRIEND_PAGES: tuple[Page, ...] = (
         chapter="[[emoji:cloud]] CLOUDLINE · BIRTHDAY MODE",
         description=(
             "Happy birthday, Piash! Cloudline status: OFF DUTY. Today's patch notes: +1 level, unlimited cake "
-            "privileges, and absolutely no responsibility for the mod queue. I added two tracks for the birthday "
-            "route—pick one, then go enjoy your day, bhai."
+            "privileges, and zero responsibility for the mod queue. I picked one friendship anthem and one anime "
+            "opening for your soundtrack. Choose your entrance music, bhai, then enjoy the day."
         ),
         color=0xC7DDED,
         asset="cloudline_opening_card.gif",
         music_tracks=(
             MusicTrack(
-                title="Sparkle - Original Version",
-                artist="RADWIMPS",
-                url="https://open.spotify.com/track/1HNvADmPBGAExeyIHkcJtd",
-                button_label="Listen · Sparkle",
+                title="Tum Hi Ho Bandhu",
+                artist="Pritam · Neeraj Shridhar · Kavita Seth",
+                url="https://open.spotify.com/track/7H3mfOvtPNA8YDF3EdKy0L",
+                button_label="Listen · Tum Hi Ho Bandhu",
             ),
             MusicTrack(
-                title="One Summer's Day",
-                artist="Joe Hisaishi",
-                url="https://open.spotify.com/track/5tnSl9QmQLvlaQE482DWZh",
-                button_label="Listen · One Summer's Day",
+                title="Blue Bird",
+                artist="Ikimonogakari",
+                url="https://open.spotify.com/track/1WdkBwAsdznWw9xM69KmvR",
+                button_label="Listen · Blue Bird",
             ),
         ),
     ),
@@ -150,10 +149,10 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="Official notice: you're off duty",
         chapter="[[emoji:ticket]] CHIEF MODERATOR · OFF DUTY",
         description=(
-            "Official notice: Chief Moderator is OFF DUTY. No queue to clear, no server emergency to solve, and no need "
-            "to check every notification. The team can survive without you for a day. Go eat something good, draw "
-            "something fun, and watch something actually worth the time.\n\n"
-            "আজকে কাজ কম, মজা বেশি।"
+            "OFFICIAL NOTICE: Chief Moderator is OFF DUTY. No queue to clear, no server emergency to solve, "
+            "and no checking every notification. The team will manage. Your only tasks today are to eat something "
+            "good, make something just for fun, and watch an anime episode without multitasking.\n\n"
+            "আজকে কাজ কম, মজা বেশি—আজকে নিজের জন্য সময় রাখ।"
         ),
         color=0xDCEAF2,
         asset="cloudline_offduty_card.png",
@@ -162,14 +161,10 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="From your best friend",
         chapter="[[emoji:heart]] NO FORMAL SPEECH",
         description=(
-            "Piash, I'm genuinely glad you're my best friend. Keep making art even when the first draft looks rough, "
-            "keep finding anime that make you pause at the credits, and keep turning random ideas into things. "
-            "You don't need to have everything figured out this year, Cloudline.\n\n"
-            "More blank pages to fill.\n"
-            "More skies worth staring at.\n"
-            "More stories worth staying for.\n"
-            "And more days when you're the one who gets to log off first.\n\n"
-            "ভালো থাকিস, নিজের মতো থাকিস। সামনে আরও অনেক ভালো সময় আসুক।"
+            "Piash, best-friend update: more sketchbook pages, more anime openings you never skip, "
+            "more ideas that begin as jokes and somehow become projects, and more conversations that wander "
+            "far away from their original topic. You're a genuinely good friend, and I'm glad I get to call you mine.\n\n"
+            "সামনে আরও অনেক গল্প, হাসি আর নতুন কাজ বাকি। নিজের মতো থাকিস, ভালো থাকিস, bro."
         ),
         color=0xD9E2F0,
         asset="cloudline_friend_card.png",
@@ -178,8 +173,8 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="Cake protocol: approved.",
         chapter="[[emoji:cake]] MAKE A WISH",
         description=(
-            "Cake protocol: approved. Make a wish and keep it classified. Your only task is to tap the button. "
-            "Birthday privilege: cake first, responsibilities tomorrow. The mod queue can wait until the next episode."
+            "Cake protocol: APPROVED. Make a wish and keep it classified. Your only task is to tap the button. "
+            "Birthday privilege: cake first, responsibilities tomorrow. The mod queue can wait for the next episode."
         ),
         color=0xE9E7D9,
         asset="cloudline_cake_moment.gif",
