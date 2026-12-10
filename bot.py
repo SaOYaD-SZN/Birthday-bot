@@ -41,7 +41,7 @@ if OWNER_USER_ID in {profile.recipient_id for profile in PROFILES.values()}:
 
 store = Store(DB_PATH)
 # The media fingerprint means adding/removing a photo or voice note forces a fresh preview.
-APP_REVISION = "birthday-journey-v19-curated-soundtracks-original-letter-writing-v1"
+APP_REVISION = "birthday-journey-v20-personal-soundtrack-and-original-verses-v1"
 revision_changed = store.apply_revision_safety_migration(
     APP_REVISION, tuple(PROFILES), OWNER_USER_ID
 )
@@ -217,7 +217,7 @@ class BirthdayFinalView(discord.ui.View):
             label="Back",
             emoji=button_emoji("back"),
             style=discord.ButtonStyle.secondary,
-            custom_id=f"birthday_journey:final-back:{profile_key}:v19",
+            custom_id=f"birthday_journey:final-back:{profile_key}:v20",
             row=0,
         )
         back.callback = self.go_back
@@ -228,7 +228,7 @@ class BirthdayFinalView(discord.ui.View):
                 label="Save this card",
                 emoji=button_emoji("sparkle"),
                 style=discord.ButtonStyle.secondary,
-                custom_id=f"birthday_journey:keepsake:{profile_key}:v19",
+                custom_id=f"birthday_journey:keepsake:{profile_key}:v20",
                 row=0,
             )
             keepsake.callback = self.open_keepsake
@@ -238,7 +238,7 @@ class BirthdayFinalView(discord.ui.View):
             label="Leave a reply · optional",
             emoji=button_emoji("envelope"),
             style=discord.ButtonStyle.secondary,
-            custom_id=f"birthday_journey:reply:{profile_key}:v19",
+            custom_id=f"birthday_journey:reply:{profile_key}:v20",
             row=0,
         )
         reply.callback = self.write_note
@@ -246,7 +246,7 @@ class BirthdayFinalView(discord.ui.View):
             label="Finish",
             emoji=button_emoji("check"),
             style=discord.ButtonStyle.success,
-            custom_id=f"birthday_journey:finish:{profile_key}:v19",
+            custom_id=f"birthday_journey:finish:{profile_key}:v20",
             row=0,
         )
         finish.callback = self.finish
@@ -355,7 +355,7 @@ class BirthdayPageView(discord.ui.View):
                 label="Back",
                 emoji=button_emoji("back"),
                 style=discord.ButtonStyle.secondary,
-                custom_id=f"birthday_journey:back:{profile_key}:{page_index}:v19",
+                custom_id=f"birthday_journey:back:{profile_key}:{page_index}:v20",
                 row=0,
             )
             back.callback = self.go_back
@@ -366,7 +366,7 @@ class BirthdayPageView(discord.ui.View):
                 label="Blow out the candles",
                 emoji=button_emoji("candle"),
                 style=discord.ButtonStyle.success,
-                custom_id=f"birthday_journey:blow:{profile_key}:{page_index}:v19",
+                custom_id=f"birthday_journey:blow:{profile_key}:{page_index}:v20",
                 row=0,
             )
             candle.callback = self.blow
@@ -376,7 +376,7 @@ class BirthdayPageView(discord.ui.View):
                 label="Next",
                 emoji=button_emoji("next"),
                 style=discord.ButtonStyle.primary,
-                custom_id=f"birthday_journey:next:{profile_key}:{page_index}:v19",
+                custom_id=f"birthday_journey:next:{profile_key}:{page_index}:v20",
                 row=0,
             )
             nxt.callback = self.go_next
