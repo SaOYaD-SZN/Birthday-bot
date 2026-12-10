@@ -52,28 +52,48 @@ V17_DEFAULT_MESSAGES = {
     ),
 }
 
+# V18 shipped defaults are migrated to the refreshed V19 wording only when unchanged.
+V18_DEFAULT_MESSAGES = {
+    "her": (
+        "Saida, I wanted to leave one last note here instead of another generic birthday line. "
+        "I'm glad our paths crossed, and I genuinely enjoy the thoughtful way you express yourself. "
+        "I hope the year ahead gives you room to grow into the things you're working towards, "
+        "time for the people and pages you love, and ordinary days that turn out better than expected.\n\n"
+        "জীবনের নতুন বছরটা সুন্দর হোক। নিজের স্বপ্নের দিকে এগিয়ে যেও, আর নিজের যত্ন নিও। "
+        "তোমার জন্য মন থেকে অনেক শুভকামনা."
+    ),
+    "friend": (
+        "Piash, another year unlocked—and somehow there's still a mod queue to escape from. "
+        "Seriously though, I'm grateful to have you as my best friend. Here's to new sketches, "
+        "anime recommendations worth sharing, ideas that make it out of the notebook, and "
+        "random conversations that turn into great memories. Whatever this year brings, I hope "
+        "it gives you plenty to look forward to. Happy birthday, Cloudline."
+    ),
+}
+
 DEFAULTS: dict[str, dict[str, str]] = {
     "her": {
         "nickname": "Saida Jannat",
         "alias": "Saida",
         "custom_message": (
-            "Saida, I wanted to leave one last note here instead of another generic birthday line. "
-            "I'm glad our paths crossed, and I genuinely enjoy the thoughtful way you express yourself. "
-            "I hope the year ahead gives you room to grow into the things you're working towards, "
-            "time for the people and pages you love, and ordinary days that turn out better than expected.\n\n"
-            "জীবনের নতুন বছরটা সুন্দর হোক। নিজের স্বপ্নের দিকে এগিয়ে যেও, আর নিজের যত্ন নিও। "
-            "তোমার জন্য মন থেকে অনেক শুভকামনা."
+            "Saida, I wanted to leave you with something a little more lasting than a quick birthday line. "
+            "I'm glad we got to know each other, and I appreciate the thought you put into your words and the way "
+            "you notice small things. I hope this year gives you room to explore what you love, confidence to follow "
+            "what matters to you, and good people beside you along the way. May you collect moments you'll be happy "
+            "to remember.\n\n"
+            "নতুন বছরটা তোমার জন্য সুন্দর হোক। নিজের স্বপ্নের দিকে এগিয়ে যেও, আর নিজের যত্ন নিও। "
+            "তোমার জন্য মন থেকে অনেক শুভকামনা।"
         ),
     },
     "friend": {
         "nickname": "Piash Talukdar",
         "alias": "Cloudline",
         "custom_message": (
-            "Piash, another year unlocked—and somehow there's still a mod queue to escape from. "
-            "Seriously though, I'm grateful to have you as my best friend. Here's to new sketches, "
-            "anime recommendations worth sharing, ideas that make it out of the notebook, and "
-            "random conversations that turn into great memories. Whatever this year brings, I hope "
-            "it gives you plenty to look forward to. Happy birthday, Cloudline."
+            "Piash, another year unlocked. I'm genuinely glad to have you as my best friend. I hope this year "
+            "fills your sketchbook with ideas you love, puts a few unforgettable anime on your watchlist, and gives "
+            "you plenty of reasons to laugh. Here's to more conversations that wander, plans that work out, and "
+            "new projects worth being proud of. And remember: your birthday is a full-day exemption from the mod "
+            "queue. Happy birthday, Cloudline."
         ),
     },
 }
@@ -96,6 +116,7 @@ def load_personal(profile_key: str, path: Path = PERSONAL_PATH) -> dict[str, str
                 LEGACY_DEFAULT_MESSAGES.get(profile_key),
                 V17_LEGACY_MESSAGES.get(profile_key),
                 V17_DEFAULT_MESSAGES.get(profile_key),
+                V18_DEFAULT_MESSAGES.get(profile_key),
             }:
                 continue
             cleaned[key] = value.strip()[:limit]
