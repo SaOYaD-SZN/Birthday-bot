@@ -163,7 +163,7 @@ FRIEND_PAGES: tuple[Page, ...] = (
         description=(
             "Piash, best-friend update: more sketchbook pages, more anime openings you never skip, "
             "more ideas that begin as jokes and somehow become projects, and more conversations that wander "
-            "far away from their original topic. You're a genuinely good friend, and I'm glad I get to call you mine.\n\n"
+            "far away from their original topic. You're a genuinely good friend, Cloudline, and I'm glad I get to call you mine.\n\n"
             "সামনে আরও অনেক গল্প, হাসি আর নতুন কাজ বাকি। নিজের মতো থাকিস, ভালো থাকিস, bro."
         ),
         color=0xD9E2F0,
