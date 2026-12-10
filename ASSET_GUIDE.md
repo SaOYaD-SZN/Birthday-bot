@@ -1,8 +1,8 @@
 # V17 Asset Guide
 
-V17 deliberately retires the generic V15/V16 placeholder art. The bot remains usable without images; the page embeds simply omit their image attachment until the final assets have been generated and placed at the exact paths below.
+The V17 visual pack is **bundled in this repository**. These are the exact paths used by the bot and the Developer Portal artwork.
 
-## Required story art
+## Story artwork
 
 | Path | Format | Dimensions | Used on |
 |---|---|---:|---|
@@ -20,14 +20,19 @@ V17 deliberately retires the generic V15/V16 placeholder art. The bot remains us
 | Path | Format | Dimensions | Use |
 |---|---|---:|---|
 | `branding/birthday_journey_app_cover.png` | PNG | 1200×300 | Developer Portal application cover |
-| `branding/birthday_journey_banner.gif` | GIF | 1200×300 | Optional in-message banner |
+| `branding/birthday_journey_banner.gif` | GIF | 1200×300 | Optional animated banner |
 
-## Status
+## Application emojis
 
-Current V17 code package does not include final visual artwork. This is intentional because the previous generic artwork was not approved. Run:
+`emoji_pack/manifest.json` is the authoritative list: 14 static PNGs and 5 animated GIFs. Each file is 128×128, transparent, and below Discord's 256-KiB upload limit. The bot uses the aliases in `brand_emojis.py` and falls back to small typographic marks until application emoji IDs are available.
+
+## Validation
+
+Run both checks from the repository root:
 
 ```bash
-python tools/asset_report.py
+python tools/asset_report.py --strict
+python upload_app_emojis.py --dry-run
 ```
 
-The report lists missing files and validates any art that has been added. The detailed creation brief is `VISUAL_ASSET_PROMPT_V17.md`.
+The first validates story and branding formats, dimensions and GIF looping. The second validates all 19 emoji files without contacting Discord. To upload after reviewing the pack, set `APPLICATION_ID` in `.env` and run `python upload_app_emojis.py`. The uploader never replaces an existing emoji with the same name.
