@@ -1,4 +1,4 @@
-# Birthday Journey · V17
+# Birthday Journey · V18
 
 A two-person Discord birthday DM experience with separate journeys for **Saida Jannat** and **Piash Talukdar (Cloudline)**.
 
@@ -17,8 +17,12 @@ Both schedules start disarmed. The bot must be online at the scheduled time. Dat
 
 Each journey has four short pages and a final personal card. Back/Next edits the same DM instead of creating a pile of messages. Each journey includes a one-tap candle moment, and the final reply form is optional and clearly says that replies go privately to the organiser.
 
-- **Saida:** birthday greeting with the original video button, year-ahead wishes with a Bangla line, a STEAMer ACADEMY appreciation note, and the candle moment.
-- **Piash / Cloudline:** relaxed birthday greeting, Chief Moderator off-duty note, best-friend message mentioning anime and art, and the candle moment.
+- **Saida:** a letter-style opening with her original video and two soundtrack links, an original four-line wish with Bangla, a STEAMer ACADEMY appreciation note, and a candle moment.
+- **Piash / Cloudline:** a playful off-duty opening with two anime-film / piano soundtrack links, a Chief Moderator notice, a friendship note, and a candle moment.
+
+### Soundtrack
+
+Each opening card has two optional Spotify buttons. Saida's pair is **Iktara** and **Love You Zindagi**; Piash's pair is **Sparkle - Original Version** and **One Summer's Day**. The buttons open the track pages in Spotify; the bot does not stream, download, or redistribute music. All new writing is original and does not copy song lyrics.
 
 There are no random unlock words, mandatory quizzes, countdown DMs, or automatic follow-up messages. The wording avoids invented shared memories and fake personality statistics.
 
@@ -90,7 +94,7 @@ Other organiser commands:
 !guide
 ```
 
-A code/story revision invalidates old preview approvals and disarms pending sends. Run both previews again before arming after an update.
+A code/story/music revision invalidates old preview approvals and disarms pending sends. Run both previews again before arming after an update.
 
 ## Data and upgrades
 
