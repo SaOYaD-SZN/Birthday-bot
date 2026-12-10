@@ -895,7 +895,7 @@ async def doctor_command(ctx: commands.Context) -> None:
         return
     now = datetime.now(BDT)
     lines = [f"**Pre-flight check** · bot time {now:%d %b %Y %H:%M} Asia/Dhaka · latency {bot.latency * 1000:.0f} ms"]
-    lines.append(f"Application-owned emojis loaded: **{loaded_emoji_count()}** (V17 artwork files must be generated before the uploader can run).")
+    lines.append(f"Application-owned emojis loaded: **{loaded_emoji_count()}**. Validate the bundled 19-item pack with `python upload_app_emojis.py --dry-run` before uploading.")
     missing_visuals = pending_visual_assets(ROOT)
     if missing_visuals:
         lines.append(f"Visual assets pending: **{len(missing_visuals)}**. Pages remain usable without artwork; see `VISUAL_ASSET_PROMPT_V17.md`.")
