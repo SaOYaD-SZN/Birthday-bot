@@ -17,7 +17,7 @@ def test_names_and_personal_notes_are_ready_by_default():
     her = load_personal("her")
     friend = load_personal("friend")
     assert her["nickname"] == "Saida Jannat" and her["alias"] == "Saida"
-    assert "glad we got to know each other" in her["custom_message"]
+    assert "you mean a lot to me" in her["custom_message"].casefold()
     assert "তোমার জন্য" in her["custom_message"]
     assert friend["nickname"] == "Piash Talukdar" and friend["alias"] == "Cloudline"
     assert "best friend" in friend["custom_message"]
