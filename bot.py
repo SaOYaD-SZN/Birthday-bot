@@ -681,7 +681,7 @@ async def preview_command(ctx: commands.Context, profile_name: str = "her") -> N
     if not is_owner(ctx):
         return
     try:
-        profile = parse_profile_or_default(profile_name)
+        profile = get_profile(profile_name)
         active = store.get_session(OWNER_USER_ID)
         if active and active["mode"] == "preview" and active.get("profile_key") != profile.key:
             await ctx.reply(
@@ -711,7 +711,7 @@ async def stop_preview_command(ctx: commands.Context, profile_name: str = "her")
     if not is_owner(ctx):
         return
     try:
-        profile = parse_profile_or_default(profile_name)
+        profile = get_profile(profile_name)
     except ValueError as exc:
         await ctx.reply(str(exc), mention_author=False)
         return
