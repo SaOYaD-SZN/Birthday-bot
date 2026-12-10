@@ -64,10 +64,10 @@ PAGES: tuple[Page, ...] = (
         video=True,
         music_tracks=(
             MusicTrack(
-                title="Aaj Kal Zindagi",
-                artist="Shankar Mahadevan · Shankar-Ehsaan-Loy",
-                url="https://www.youtube.com/watch?v=4Hv7MAZLbYA",
-                button_label="Watch · Aaj Kal Zindagi",
+                title="Hasi (Female Version)",
+                artist="Shreya Ghoshal · Ami Mishra",
+                url="https://www.youtube.com/watch?v=Zvp-VBmoPmI",
+                button_label="Watch · Hasi (Female Version)",
             ),
             MusicTrack(
                 title="Khaabon Ke Parinday",
@@ -87,6 +87,10 @@ PAGES: tuple[Page, ...] = (
             "And melodies that stay;\n"
             "New paths waiting past the rain,\n"
             "And small joys along the way.\n\n"
+            "Some people bring a little light wherever they go,\n"
+            "In ways they may never even know.\n"
+            "May this year bring you reasons to smile,\n"
+            "And beautiful moments worth keeping awhile.\n\n"
             "নতুন বছরটা তোমার জন্য সুন্দর হোক। নিজের স্বপ্নগুলোকে সময় দিও, আর নিজের যত্ন নিতে ভুলো না।"
         ),
         color=0xE9DCEB,
@@ -132,10 +136,10 @@ FRIEND_PAGES: tuple[Page, ...] = (
         asset="cloudline_opening_card.gif",
         music_tracks=(
             MusicTrack(
-                title="Tum Hi Ho Bandhu",
-                artist="Pritam · Neeraj Shridhar · Kavita Seth",
-                url="https://open.spotify.com/track/7H3mfOvtPNA8YDF3EdKy0L",
-                button_label="Listen · Tum Hi Ho Bandhu",
+                title="Tera Yaar Hoon Main",
+                artist="Arijit Singh · Rochak Kohli",
+                url="https://www.youtube.com/watch?v=pUh-rdWlIcY",
+                button_label="Watch · Tera Yaar Hoon Main",
             ),
             MusicTrack(
                 title="Blue Bird",
@@ -152,7 +156,11 @@ FRIEND_PAGES: tuple[Page, ...] = (
             "OFFICIAL NOTICE: Chief Moderator is OFF DUTY. No queue to clear, no server emergency to solve, "
             "and no checking every notification. The team will manage. Your only tasks today are to eat something "
             "good, make something just for fun, and watch an anime episode without multitasking.\n\n"
-            "আজকে কাজ কম, মজা বেশি—আজকে নিজের জন্য সময় রাখ।"
+            "আজকে কাজ কম, মজা বেশি—আজকে নিজের জন্য সময় রাখ।\n\n"
+            "More little adventures, more stories to tell,\n"
+            "More ridiculous jokes that somehow land well.\n"
+            "New worlds to explore, new dreams to pursue,\n"
+            "And countless good memories still waiting for you."
         ),
         color=0xDCEAF2,
         asset="cloudline_offduty_card.png",
