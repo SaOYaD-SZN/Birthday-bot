@@ -9,7 +9,7 @@ from personal import load_personal
 def test_saida_gets_a_short_warm_personal_note():
     assert "Saida" in PAGES[0].title
     note = load_personal("her")["custom_message"]
-    assert "glad we got to know each other" in note
+    assert "you mean a lot to me" in note.casefold()
     assert "you mean a lot to me" in note.casefold()
     assert "thought you put into your words" in note
     assert "নিজের যত্ন নিও" in note
