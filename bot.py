@@ -23,6 +23,7 @@ from story import (
     ASSET_DIR,
     CANDLE_LIT_ART,
     CANDLE_BLOWN_ART,
+    MusicTrack,
     pending_visual_assets,
 )
 
@@ -40,7 +41,7 @@ if OWNER_USER_ID in {profile.recipient_id for profile in PROFILES.values()}:
 
 store = Store(DB_PATH)
 # The media fingerprint means adding/removing a photo or voice note forces a fresh preview.
-APP_REVISION = "birthday-journey-v17-personal-pages-no-placeholder-art-original-emoji-manifest-v1"
+APP_REVISION = "birthday-journey-v20-personal-soundtrack-and-original-verses-v1"
 revision_changed = store.apply_revision_safety_migration(
     APP_REVISION, tuple(PROFILES), OWNER_USER_ID
 )
@@ -216,7 +217,7 @@ class BirthdayFinalView(discord.ui.View):
             label="Back",
             emoji=button_emoji("back"),
             style=discord.ButtonStyle.secondary,
-            custom_id=f"birthday_journey:final-back:{profile_key}:v17",
+            custom_id=f"birthday_journey:final-back:{profile_key}:v20",
             row=0,
         )
         back.callback = self.go_back
@@ -227,7 +228,7 @@ class BirthdayFinalView(discord.ui.View):
                 label="Save this card",
                 emoji=button_emoji("sparkle"),
                 style=discord.ButtonStyle.secondary,
-                custom_id=f"birthday_journey:keepsake:{profile_key}:v17",
+                custom_id=f"birthday_journey:keepsake:{profile_key}:v20",
                 row=0,
             )
             keepsake.callback = self.open_keepsake
@@ -237,7 +238,7 @@ class BirthdayFinalView(discord.ui.View):
             label="Leave a reply · optional",
             emoji=button_emoji("envelope"),
             style=discord.ButtonStyle.secondary,
-            custom_id=f"birthday_journey:reply:{profile_key}:v17",
+            custom_id=f"birthday_journey:reply:{profile_key}:v20",
             row=0,
         )
         reply.callback = self.write_note
@@ -245,7 +246,7 @@ class BirthdayFinalView(discord.ui.View):
             label="Finish",
             emoji=button_emoji("check"),
             style=discord.ButtonStyle.success,
-            custom_id=f"birthday_journey:finish:{profile_key}:v17",
+            custom_id=f"birthday_journey:finish:{profile_key}:v20",
             row=0,
         )
         finish.callback = self.finish
@@ -337,7 +338,14 @@ class BirthdayFinalView(discord.ui.View):
 class BirthdayPageView(discord.ui.View):
     """The current page is edited in place, so DMs never become a message pile."""
 
-    def __init__(self, profile_key: str, page_index: int, video_url: str = "", candle_scene: bool = False) -> None:
+    def __init__(
+        self,
+        profile_key: str,
+        page_index: int,
+        video_url: str = "",
+        candle_scene: bool = False,
+        music_tracks: tuple[MusicTrack, ...] = (),
+    ) -> None:
         super().__init__(timeout=None)
         self.profile_key = profile_key
         self.page_index = page_index
@@ -347,7 +355,7 @@ class BirthdayPageView(discord.ui.View):
                 label="Back",
                 emoji=button_emoji("back"),
                 style=discord.ButtonStyle.secondary,
-                custom_id=f"birthday_journey:back:{profile_key}:{page_index}:v17",
+                custom_id=f"birthday_journey:back:{profile_key}:{page_index}:v20",
                 row=0,
             )
             back.callback = self.go_back
@@ -358,7 +366,7 @@ class BirthdayPageView(discord.ui.View):
                 label="Blow out the candles",
                 emoji=button_emoji("candle"),
                 style=discord.ButtonStyle.success,
-                custom_id=f"birthday_journey:blow:{profile_key}:{page_index}:v17",
+                custom_id=f"birthday_journey:blow:{profile_key}:{page_index}:v20",
                 row=0,
             )
             candle.callback = self.blow
@@ -368,11 +376,21 @@ class BirthdayPageView(discord.ui.View):
                 label="Next",
                 emoji=button_emoji("next"),
                 style=discord.ButtonStyle.primary,
-                custom_id=f"birthday_journey:next:{profile_key}:{page_index}:v17",
+                custom_id=f"birthday_journey:next:{profile_key}:{page_index}:v20",
                 row=0,
             )
             nxt.callback = self.go_next
             self.add_item(nxt)
+
+        for track in music_tracks:
+            listen = discord.ui.Button(
+                label=track.button_label,
+                emoji="🎧",
+                style=discord.ButtonStyle.link,
+                url=track.url,
+                row=1,
+            )
+            self.add_item(listen)
 
         if video_url:
             watch = discord.ui.Button(
@@ -583,6 +601,15 @@ async def send_current_page(
         page_title = fill_placeholders(page.title, values)
         if page.video and profile.video_url:
             page_text += "\n\nThe video button opens the original birthday video."
+        if page.music_tracks:
+            soundtrack = "\n".join(
+                f"• {track.title} — {track.artist}" for track in page.music_tracks
+            )
+            page_text += (
+                "\n\n🎧 **A little soundtrack**\n"
+                + soundtrack
+                + "\nUse the music buttons below to open the tracks."
+            )
         if mode == "preview":
             page_text = "**PREVIEW FOR ORGANISER**\n\n" + page_text
         if page.candle_scene:
@@ -600,6 +627,7 @@ async def send_current_page(
             index,
             profile.video_url if page.video else "",
             candle_scene=page.candle_scene,
+            music_tracks=page.music_tracks,
         )
         if page.asset:
             asset_path = ASSET_DIR / page.asset
@@ -895,7 +923,7 @@ async def doctor_command(ctx: commands.Context) -> None:
         return
     now = datetime.now(BDT)
     lines = [f"**Pre-flight check** · bot time {now:%d %b %Y %H:%M} Asia/Dhaka · latency {bot.latency * 1000:.0f} ms"]
-    lines.append(f"Application-owned emojis loaded: **{loaded_emoji_count()}** (V17 artwork files must be generated before the uploader can run).")
+    lines.append(f"Application-owned emojis loaded: **{loaded_emoji_count()}**. Validate the bundled 19-item pack with `python upload_app_emojis.py --dry-run` before uploading.")
     missing_visuals = pending_visual_assets(ROOT)
     if missing_visuals:
         lines.append(f"Visual assets pending: **{len(missing_visuals)}**. Pages remain usable without artwork; see `VISUAL_ASSET_PROMPT_V17.md`.")

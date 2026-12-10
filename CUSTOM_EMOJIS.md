@@ -1,23 +1,23 @@
 # V17 Original Discord Emoji Pack
 
-The emoji links supplied by the user are **style references only**. V17 does not copy their art, frames, IDs or names.
+The repository includes the complete original V17 pack: **14 static PNGs and 5 animated GIFs**. The emoji links supplied as references informed the visual direction only; this artwork uses its own names and designs.
 
-The future pack contains 14 static and 5 animated original emojis. Each must be a separate transparent 128×128 PNG/GIF, below 256 KiB. Animated GIFs must be smooth and loop forever. Details must remain legible at 24–32 px.
+Each file is a separate transparent 128×128 image. Animated GIFs loop continuously, and every file must remain below 256 KiB. The authoritative filename/key list is `emoji_pack/manifest.json`.
 
-The authoritative filename/key list is `emoji_pack/manifest.json`. The bot uses the keys from `brand_emojis.py` and displays a compact typographic fallback until the app emoji IDs exist.
+The bot uses the aliases from `brand_emojis.py`. Until application emoji IDs are uploaded and saved locally in `app_emojis.json`, it displays a compact typographic fallback.
 
-There are intentionally no actual emoji image files in this V17 source ZIP. The old V15/V16 starter pack was retired because it did not match the visual quality the user wants. Do not upload it. Generate the new files using `VISUAL_ASSET_PROMPT_V17.md`, then validate:
+Validate the complete pack without contacting Discord:
 
 ```bash
 python upload_app_emojis.py --dry-run
 ```
 
-Only after the dry run passes, set `APPLICATION_ID` and `DISCORD_TOKEN` in `.env` and run:
+After reviewing the artwork, set `APPLICATION_ID` and `DISCORD_TOKEN` in `.env`, then upload:
 
 ```bash
 python upload_app_emojis.py
 ```
 
-The uploader only reads the explicit V17 manifest. It does not scan random folders or upload any legacy assets. It keeps an existing app emoji with the same name rather than silently replacing artwork.
+The uploader reads only the explicit manifest, checks dimensions, transparency, looping GIFs and the under-256-KiB limit. It keeps an existing application emoji with the same name rather than silently replacing its artwork. Restart the bot after upload so it loads the generated `app_emojis.json`.
 
-Discord application-owned emoji references can be used by the app without the `USE_EXTERNAL_EMOJIS` permission. Current Discord documentation states an application can own up to 2,000 emojis and that each upload must be below 256 KiB. See https://discord.com/developers/docs/resources/emoji.
+See [Discord's application emoji documentation](https://discord.com/developers/docs/resources/emoji) for current platform limits.

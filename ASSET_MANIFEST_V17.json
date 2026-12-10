@@ -11,7 +11,7 @@
       "path": "branding/birthday_journey_banner.gif",
       "format": "GIF",
       "size": "1200x300",
-      "frames": 10,
+      "frames": 8,
       "loop": true
     }
   ],
@@ -20,7 +20,7 @@
       "path": "assets/saida_opening_card.gif",
       "format": "GIF",
       "size": "1200x675",
-      "frames": 10,
+      "frames": 8,
       "loop": true
     },
     {
@@ -37,14 +37,14 @@
       "path": "assets/saida_cake_moment.gif",
       "format": "GIF",
       "size": "1200x675",
-      "frames": 10,
+      "frames": 8,
       "loop": true
     },
     {
       "path": "assets/cloudline_opening_card.gif",
       "format": "GIF",
       "size": "1200x675",
-      "frames": 10,
+      "frames": 8,
       "loop": true
     },
     {
@@ -61,7 +61,7 @@
       "path": "assets/cloudline_cake_moment.gif",
       "format": "GIF",
       "size": "1200x675",
-      "frames": 10,
+      "frames": 8,
       "loop": true
     }
   ],
@@ -69,5 +69,5 @@
   "emoji_count": 19,
   "emoji_dimensions": "128x128",
   "emoji_max_bytes": 262143,
-  "notes": "Original V17 illustration assets generated from custom visual sheets. GIFs are subtle loops. Review artwork before production use."
+  "notes": "Original V17 illustration assets. All bundled GIFs are subtle 8-frame seamless loops; review artwork before production use."
 }
