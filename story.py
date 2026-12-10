@@ -1,10 +1,18 @@
-"""Short, personal birthday journeys; finished V17 artwork is added later from the asset brief."""
+"""Four-page birthday journeys with original writing and optional external music links."""
 from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
 
 ASSET_DIR = Path(__file__).parent / "assets"
+
+
+@dataclass(frozen=True)
+class MusicTrack:
+    title: str
+    artist: str
+    url: str
+    button_label: str
 
 
 @dataclass(frozen=True)
@@ -17,6 +25,7 @@ class Page:
     chapter: str = "A BIRTHDAY NOTE"
     image_url: str | None = None
     candle_scene: bool = False
+    music_tracks: tuple[MusicTrack, ...] = ()
 
 
 # Small keyboard-drawn art remains as a graceful fallback until the bespoke cake art is added.
@@ -45,20 +54,40 @@ PAGES: tuple[Page, ...] = (
         title="[[emoji:flower]] Happy birthday, Saida.",
         chapter="[[emoji:envelope]] A LITTLE NOTE FOR YOU",
         description=(
-            "Happy birthday, Saida. I wanted to make you something a little more personal than a quick message. "
-            "I've put a few small things together here for you. I hope today feels happy, calm and properly yours.\n\n"
-            "Your video is here too—watch it whenever you have a quiet moment."
+            "Happy birthday, Saida. I wanted this to feel a little more like a small letter than a quick notification. "
+            "Nothing you need to rush through—just a few pages, a little soundtrack, and the video I wanted you to have. "
+            "I hope today brings you warmth, good company, and at least one moment that feels completely yours.\n\n"
+            "The video button opens your original birthday video whenever you're ready."
         ),
         color=0xE9C6D9,
         asset="saida_opening_card.gif",
         video=True,
+        music_tracks=(
+            MusicTrack(
+                title="Iktara",
+                artist="Amit Trivedi, Kavita Seth & Amitabh Bhattacharya",
+                url="https://open.spotify.com/track/0RJ7HhnQxJEOpGC5Htmez4",
+                button_label="Listen · Iktara",
+            ),
+            MusicTrack(
+                title="Love You Zindagi",
+                artist="Amit Trivedi & Jasleen Royal",
+                url="https://open.spotify.com/track/6k3XXCE1ZzwevQlxf8dNaw",
+                button_label="Listen · Love You Zindagi",
+            ),
+        ),
     ),
     Page(
         title="Hope today has a few good surprises",
         chapter="[[emoji:star]] JUST A FEW THINGS",
         description=(
-            "I hope you get time for the things you enjoy, people who make you laugh, and at least one moment "
-            "you'll want to remember. No big speech. Just wishing you a really good year ahead.\n\n"
+            "I hope the year ahead is kind in the quiet ways, too: a page that holds your attention, a song that finds "
+            "the right mood, and a plan that finally works out. May you keep finding little reasons to be glad you "
+            "showed up for your own life.\n\n"
+            "May your mornings leave room to grow,\n"
+            "May good things find you as you go;\n"
+            "And when the days feel full or fast,\n"
+            "May gentle moments be the ones that last.\n\n"
             "আজকের দিনটা নিজের মতো করে উপভোগ করো। নিজের যত্ন নিও।"
         ),
         color=0xE9DCEB,
@@ -68,9 +97,10 @@ PAGES: tuple[Page, ...] = (
         title="A little note from the community",
         chapter="[[emoji:flower]] FROM STEAMER ACADEMY",
         description=(
-            "And from the STEAMer ACADEMY side: thank you for the time and care you give to the community. "
-            "The small things you do matter too.\n\n"
-            "আজকে mod queue একটু অপেক্ষা করুক—এবার তোমার দিন।"
+            "From the STEAMer ACADEMY corner, thank you for the patience, time and care you put into our community. "
+            "A lot of the work that makes a place welcoming happens quietly, and it deserves to be noticed. "
+            "The small things you do matter.\n\n"
+            "আজকে mod queue একটু অপেক্ষা করুক—আজকের দিনটা তোমার।"
         ),
         color=0xDCE9E7,
         asset="saida_community_card.png",
@@ -79,8 +109,9 @@ PAGES: tuple[Page, ...] = (
         title="Okay, cake time.",
         chapter="[[emoji:candle]] MAKE A WISH",
         description=(
-            "You don't have to tell anyone what you wished for. Just tap the button when you're ready. "
-            "Hope it brings you something good."
+            "Take a breath, make a wish, and keep it to yourself. No grand speech needed. Just a small pause "
+            "for something you hope the coming year brings. I hope the next chapter gives you room to grow, "
+            "people who cheer you on, and plenty of ordinary days that turn out beautifully."
         ),
         color=0xF2DCE2,
         asset="saida_cake_moment.gif",
@@ -94,18 +125,34 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="Happy birthday, Piash!",
         chapter="[[emoji:cloud]] CLOUDLINE · BIRTHDAY MODE",
         description=(
-            "Happy birthday, bro. Cloudline status for today: OFF DUTY. Your only assignment is to enjoy the day, "
-            "get something good to eat and stay away from the mod queue for a bit."
+            "Happy birthday, Piash! Cloudline status: OFF DUTY. Today's patch notes: +1 level, unlimited cake "
+            "privileges, and absolutely no responsibility for the mod queue. I added two tracks for the birthday "
+            "route—pick one, then go enjoy your day, bhai."
         ),
         color=0xC7DDED,
         asset="cloudline_opening_card.gif",
+        music_tracks=(
+            MusicTrack(
+                title="Sparkle - Original Version",
+                artist="RADWIMPS",
+                url="https://open.spotify.com/track/1HNvADmPBGAExeyIHkcJtd",
+                button_label="Listen · Sparkle",
+            ),
+            MusicTrack(
+                title="One Summer's Day",
+                artist="Joe Hisaishi",
+                url="https://open.spotify.com/track/5tnSl9QmQLvlaQE482DWZh",
+                button_label="Listen · One Summer's Day",
+            ),
+        ),
     ),
     Page(
         title="Official notice: you're off duty",
         chapter="[[emoji:ticket]] CHIEF MODERATOR · OFF DUTY",
         description=(
-            "Chief Moderator is OFF DUTY. No queue to clear, no server emergency to solve, no need to check every notification. "
-            "We'll manage. Go enjoy your birthday, bhai.\n\n"
+            "Official notice: Chief Moderator is OFF DUTY. No queue to clear, no server emergency to solve, and no need "
+            "to check every notification. The team can survive without you for a day. Go eat something good, draw "
+            "something fun, and watch something actually worth the time.\n\n"
             "আজকে কাজ কম, মজা বেশি।"
         ),
         color=0xDCEAF2,
@@ -115,8 +162,13 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="From your best friend",
         chapter="[[emoji:heart]] NO FORMAL SPEECH",
         description=(
-            "Piash, I'm glad you're my best friend, bro. Hope this year brings you good art, a few anime that are actually "
-            "worth the time, new things to make, and plenty of reasons to laugh. Cloudline deserves a good year.\n\n"
+            "Bro, I'm genuinely glad you're my best friend. Keep making art even when the first draft looks rough, "
+            "keep finding anime that make you pause at the credits, and keep turning random ideas into things. "
+            "You don't need to have everything figured out this year.\n\n"
+            "More blank pages to fill.\n"
+            "More skies worth staring at.\n"
+            "More stories worth staying for.\n"
+            "And more days when you're the one who gets to log off first.\n\n"
             "ভালো থাকিস, নিজের মতো থাকিস। সামনে আরও অনেক ভালো সময় আসুক।"
         ),
         color=0xD9E2F0,
@@ -126,8 +178,8 @@ FRIEND_PAGES: tuple[Page, ...] = (
         title="Cake protocol: approved.",
         chapter="[[emoji:cake]] MAKE A WISH",
         description=(
-            "Make a wish and keep it classified. Tap the button when you're ready. "
-            "Birthday privilege: cake first, responsibilities tomorrow."
+            "Cake protocol: approved. Make a wish and keep it classified. Your only task is to tap the button. "
+            "Birthday privilege: cake first, responsibilities tomorrow. The mod queue can wait until the next episode."
         ),
         color=0xE9E7D9,
         asset="cloudline_cake_moment.gif",
@@ -160,6 +212,15 @@ def validate_story() -> None:
                 raise ValueError(f"{key} page {index} is too long")
             if page.asset and (Path(page.asset).is_absolute() or ".." in Path(page.asset).parts):
                 raise ValueError(f"{key} page {index} has an unsafe asset path")
+            if len(page.music_tracks) > 2:
+                raise ValueError(f"{key} page {index} has too many music buttons")
+            if page.music_tracks and index != 1:
+                raise ValueError(f"{key} music buttons must stay on the opening page")
+            for track in page.music_tracks:
+                if not track.title.strip() or not track.artist.strip() or not track.button_label.strip():
+                    raise ValueError(f"{key} page {index} has an incomplete music track")
+                if not track.url.startswith(("https://", "http://")):
+                    raise ValueError(f"{key} page {index} has an unsafe music URL")
     if not PAGES[0].video:
         raise ValueError("Saida's video must remain on the opening page")
     if not PAGES[-1].candle_scene or not FRIEND_PAGES[-1].candle_scene:
