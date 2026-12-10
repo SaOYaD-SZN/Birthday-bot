@@ -83,6 +83,38 @@ def use_user(monkeypatch, user):
     monkeypatch.setattr(botmod, "get_user_or_fail", fake_lookup)
 
 
+# ------------------------------------------------------------------ organiser preview commands
+
+
+@pytest.mark.parametrize("profile_key", ["her", "friend"])
+def test_preview_command_uses_existing_profile_resolver(monkeypatch, profile_key):
+    owner = FakeUser(botmod.OWNER_USER_ID, "organiser")
+    use_user(monkeypatch, owner)
+    monkeypatch.setattr(botmod, "start_journey", AsyncMock())
+    ctx = MagicMock()
+    ctx.author.id = botmod.OWNER_USER_ID
+    ctx.reply = AsyncMock()
+
+    run(botmod.preview_command.callback(ctx, profile_key))
+
+    botmod.start_journey.assert_awaited_once_with(owner, "preview", profile_key)
+    ctx.reply.assert_awaited_once()
+    assert "started in your DMs" in ctx.reply.await_args.args[0]
+    assert botmod.store.get_setting(f"preview_completed:{profile_key}", "0") == "0"
+
+
+@pytest.mark.parametrize("profile_key", ["her", "friend"])
+def test_stop_preview_command_resolves_profile_and_handles_no_active_preview(profile_key):
+    ctx = MagicMock()
+    ctx.author.id = botmod.OWNER_USER_ID
+    ctx.reply = AsyncMock()
+
+    run(botmod.stop_preview_command.callback(ctx, profile_key))
+
+    ctx.reply.assert_awaited_once()
+    assert "There isn't an active" in ctx.reply.await_args.args[0]
+
+
 # ------------------------------------------------------------------ one-card opening (no multi-message countdown)
 
 @pytest.mark.parametrize("key,uid", [("friend", FRIEND_ID), ("her", HER_ID)])
